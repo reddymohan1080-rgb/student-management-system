@@ -1,0 +1,20 @@
+{
+    "S002": {
+        "student_id": "S002",
+        "name": "Meera",
+        "marks": 92,
+        "grade": "A"
+    },
+    "S003": {
+        "student_id": "S003",
+        "name": "Rohan",
+        "marks": 76,
+        "grade": "B"
+    },
+    "S006": {
+        "student_id": "S006",
+        "name": "roshan",
+        "marks": 45,
+        "grade": "D"
+    }
+}
